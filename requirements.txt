@@ -1,0 +1,9 @@
+streamlit>=1.69
+supabase>=2.0
+pandas
+python-docx
+tzdata
+fpdf2
+openpyxl
+google-auth
+requests
